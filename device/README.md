@@ -25,7 +25,7 @@ With internet on the board:
 
 ```bash
 ssh xilinx@<pynq-ip>
-git clone https://github.com/sushant-mishra-dtu/Burnwatch.git ~/burnwatch
+git clone https://github.com/NoSlackSushant/Burnwatch.git ~/burnwatch
 ```
 
 Without internet, copy from the laptop (PowerShell has `ssh`/`scp`):

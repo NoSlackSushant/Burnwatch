@@ -64,7 +64,7 @@ Owners follow Case A in BUILD_PLAN.md section 8 (Vivado on the Codex machine). *
 - IoT ATS endpoint: 
 - S3 bucket / DynamoDB table / SNS topic: 
 - PYNQ IP address: 
-- GitHub repo URL: https://github.com/sushant-mishra-dtu/Burnwatch (public, branch `main`)
+- GitHub repo URL: https://github.com/NoSlackSushant/Burnwatch (public, branch `main`)
 - Laptop cameras: OpenCV 4.13 (pip) opens webcams via Media Foundation only (DSHOW-by-index unsupported); indices 0 and 1 both deliver 1280×720 @ 30. Monitors without the PYNQ: 0 = 2560×1440 primary, 1 = 1920×1080.
 - Codex P4 tooling: Python 3.13.5; Lambda runtime python3.13; SAM CLI 1.168.0 installed in ignored cloud/.venv. AWS CLI is not currently on PATH. SAM validation/build and 14 cloud tests passed locally; no cloud deployment or real MQTT test yet.
 - P4 device environment keys: IOT_ENDPOINT, CAMERA_ID, CLIENT_ID, CERT_PATH, KEY_PATH, CA_PATH, BUCKET, AWS_REGION, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY (device/.env.example). setup_iot.py writes absolute local certificate paths; change those paths after copying to the PYNQ.
